@@ -53,6 +53,8 @@
     * String
 * Occurence
   * Integer
+* Tags
+  * List
 ## Controls collection
 * Name
   * String
