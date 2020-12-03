@@ -11,6 +11,61 @@
 * Sector
   * String
 * Location
-  * String
+  * Dictionary
+    * Country
+    * State
+    * City
 * Size
   * String
+* Risks
+  * List
+    * ObjectId
+* Controls
+  * List
+    * ObjectId
+* Users
+  * List
+    * ObjectId
+
+## Risks collection
+* Name
+  * String
+* Description
+  * String
+* Impacted sectors
+  * List
+    * String
+* Level
+  * Integer
+* Type
+  * String
+* Potential effect
+  * String
+* Cost
+  * String
+* Severity
+  * Integer
+* Additional controls
+  * List
+    * ObjectId
+* Potential causes
+  * List
+    * String
+* Occurence
+  * Integer
+## Controls collection
+* Name
+  * String
+* Description
+  * String
+* Cost
+  * String
+* Detection mechanisms
+  * String
+* Detection
+  * Integer
+* NPR
+  * Integer
+* Related risks
+  * List
+    * ObjectId
