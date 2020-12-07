@@ -58,3 +58,36 @@ None
 ### Data
 * **GET** -> ??
 * **POST** -> ??
+
+## Create risk
+* **URL:** `/risks/add`
+* **Name:** Risk details
+* **Methods**: `GET`, `POST`
+* **URL Parameters:** None
+* **Cookies:** Company, User
+* **View**: create_risk
+### Data
+* **GET** -> ??
+* **POST** -> ??
+
+## Suggested controls
+* **URL:** `/risks/<id>/controls`
+* **Name:** Risk details
+* **Methods**: `GET`, `PATCH`
+* **URL Parameters:** id
+* **Cookies:** Company, User
+* **View**: controls_list
+### Data
+* **GET** -> ??
+* **POST** -> ??
+
+## Company controls
+* **URL:** `/dashboard/controls`
+* **Name:** Risk details
+* **Methods**: `GET`
+* **URL Parameters:** None
+* **Cookies:** Company, User
+* **View**: controls_list
+### Data
+* **GET** -> ??
+* **POST** -> ??
