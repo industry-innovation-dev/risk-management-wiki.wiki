@@ -94,11 +94,22 @@ None
 
 ## Create control
 * **URL:** `/controls/create`
-* **Name:** Add control
+* **Name:** Create control
 * **Methods**: `GET`, `POST`
 * **URL Parameters:** None
 * **Cookies:** Company, User
 * **View**: create_control
+### Data
+* **GET** -> ??
+* **POST** -> ??
+
+## Control details
+* **URL:** `/controls/<id>`
+* **Name:** Control details
+* **Methods**: `GET`, `POST`
+* **URL Parameters:** id
+* **Cookies:** Company, User
+* **View**: control_details
 ### Data
 * **GET** -> ??
 * **POST** -> ??
