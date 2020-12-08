@@ -60,7 +60,7 @@ None
 * **POST** -> ??
 
 ## Create risk
-* **URL:** `/risks/add`
+* **URL:** `/risks/create`
 * **Name:** Risk details
 * **Methods**: `GET`, `POST`
 * **URL Parameters:** None
@@ -88,6 +88,17 @@ None
 * **URL Parameters:** None
 * **Cookies:** Company, User
 * **View**: controls_list
+### Data
+* **GET** -> ??
+* **POST** -> ??
+
+## Create control
+* **URL:** `/controls/create`
+* **Name:** Add control
+* **Methods**: `GET`, `POST`
+* **URL Parameters:** None
+* **Cookies:** Company, User
+* **View**: create_control
 ### Data
 * **GET** -> ??
 * **POST** -> ??
