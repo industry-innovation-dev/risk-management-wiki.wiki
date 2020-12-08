@@ -1,7 +1,7 @@
 # Application endpoint details
 ## Root
 * **URL:** `/`
-* **Name:** Homepage
+* **Name:** home
 * **Methods:** `GET`
 * **URL Parameters:** None
 * **View:** homepage
@@ -10,7 +10,7 @@ None
 
 ## Login
 * **URL:** `/login`
-* **Name:** Login
+* **Name:** login
 * **Methods:** `GET`, `POST`
 * **URL Parameters:** None
 * **View:** login
@@ -20,7 +20,7 @@ None
 
 ## Dashboard
 * **URL:** `/dashboard`
-* **Name:** Dashboard
+* **Name:** dashboard
 * **Methods**: `GET`
 * **URL Parameters:** None
 * **Cookies:** Company, User
@@ -30,7 +30,7 @@ None
 
 ## Company risks
 * **URL:** `/dashboard/risks`
-* **Name:** Company risks
+* **Name:** dashboard_risks
 * **Methods**: `GET`
 * **URL Parameters:** None
 * **Cookies:** Company, User
@@ -40,7 +40,7 @@ None
 
 ## All available risks
 * **URL:** `/risks/all`
-* **Name:** All risks
+* **Name:** all_risks
 * **Methods**: `GET`
 * **URL Parameters:** None
 * **Cookies:** Company, User
@@ -50,7 +50,7 @@ None
 
 ## Risk details
 * **URL:** `/risks/<id>`
-* **Name:** Risk details
+* **Name:** risk_details
 * **Methods**: `GET`
 * **URL Parameters:** id
 * **Cookies:** Company, User
@@ -61,7 +61,7 @@ None
 
 ## Create risk
 * **URL:** `/risks/create`
-* **Name:** Risk details
+* **Name:** create_risk
 * **Methods**: `GET`, `POST`
 * **URL Parameters:** None
 * **Cookies:** Company, User
@@ -72,7 +72,7 @@ None
 
 ## Suggested controls
 * **URL:** `/risks/<id>/controls`
-* **Name:** Risk details
+* **Name:** risk_controls
 * **Methods**: `GET`, `PATCH`
 * **URL Parameters:** id
 * **Cookies:** Company, User
@@ -83,7 +83,7 @@ None
 
 ## Company controls
 * **URL:** `/dashboard/controls`
-* **Name:** Risk details
+* **Name:** dashboard_controls
 * **Methods**: `GET`
 * **URL Parameters:** None
 * **Cookies:** Company, User
@@ -94,7 +94,7 @@ None
 
 ## Create control
 * **URL:** `/controls/create`
-* **Name:** Create control
+* **Name:** create_control
 * **Methods**: `GET`, `POST`
 * **URL Parameters:** None
 * **Cookies:** Company, User
@@ -105,7 +105,7 @@ None
 
 ## Control details
 * **URL:** `/controls/<id>`
-* **Name:** Control details
+* **Name:** control_details
 * **Methods**: `GET`, `POST`
 * **URL Parameters:** id
 * **Cookies:** Company, User
