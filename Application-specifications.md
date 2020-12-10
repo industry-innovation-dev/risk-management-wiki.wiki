@@ -1,10 +1,11 @@
 # Environment
 ## Dependencies
-* Python 3 (>3.6)
+* Python 3 (> 3.6)
 * Venv
 * Eve (latest)
 * Flask (latest)
 * Git
+* Bootstrap (> 4.4)
 
 ## Application modules
 * **Services (appservices):** Backend module in charge of database transactions
