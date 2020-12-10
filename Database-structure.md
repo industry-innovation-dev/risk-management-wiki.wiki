@@ -3,7 +3,9 @@
 * Name
   * String
 * Password
-  * Hash - ?
+  * String
+* Role
+  * String -> ['ADMIN', 'USER']
 
 ## Companies collection
 * Name
