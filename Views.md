@@ -26,7 +26,25 @@
 ### Form fields
 * (None)
 ### Other fields
-* ??
+* **Risks card**
+  * Link to all risks
+  * Link to own risks
+  * Total risks
+  * Total risk score
+  * Unhandled risks
+* **Controls card**
+  * Link to all controls
+  * Link to own controls
+  * Controls average cost
+* **Stats card**
+  * Most common risk type
+  * Average risk cost
+  * Average severity
+  * Average occurence
+  * Average control detection
+  * NPR
+* **Tasks card**
+  * Open tasks
 ### Methods
 * `GET`
 * `POST`
