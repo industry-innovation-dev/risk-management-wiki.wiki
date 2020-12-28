@@ -74,7 +74,7 @@
   * List
     * ObjectId
 * Efficacy
-    * Number
+    * String -> ['Alto', 'Medio', 'Bajo']
 * Responsible
     * String
 * Responsible email
