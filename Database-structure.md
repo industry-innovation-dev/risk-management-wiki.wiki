@@ -68,8 +68,16 @@
   * String
 * Detection
   * Integer
-* NPR
+* NPR (Deprecated)
   * Integer
 * Related risks
   * List
     * ObjectId
+* Efficacy
+    * Number
+* Responsible
+    * String
+* Responsible email
+    * String
+* Process
+    * String -> [user defined list]
