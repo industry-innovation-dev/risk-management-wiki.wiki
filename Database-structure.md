@@ -76,9 +76,9 @@
 * Efficacy
     * String -> ['Alto', 'Medio', 'Bajo']
 * Responsible
-    * String
-* Responsible email
-    * String
+    * Dictionary
+        * Name -> String
+        * Email -> String
 * Process
     * String -> [user defined list]
 * Status
