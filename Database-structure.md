@@ -81,3 +81,5 @@
     * String
 * Process
     * String -> [user defined list]
+* Status
+    * String -> ['Implementado', 'Pendiente', 'Reemplazado']
