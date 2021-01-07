@@ -28,6 +28,9 @@
 * Users
   * List
     * ObjectId
+* Processes
+  * List
+    * String
 
 ## Risks collection
 * Name
@@ -80,6 +83,22 @@
         * Name -> String
         * Email -> String
 * Process
-    * String -> [user defined list]
+    * String
 * Status
     * String -> ['Implementado', 'Pendiente', 'Reemplazado']
+
+## Tasks collection
+* Responsible
+  * Object
+    * name -> String
+    * email -> String
+* Status
+  * String -> ['Completed', 'Pending']
+* Creation date
+  * Date
+* Completion date
+  * Date
+* Comments
+  * String
+* Related control
+  * ObjectId
