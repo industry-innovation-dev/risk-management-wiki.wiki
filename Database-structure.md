@@ -94,10 +94,10 @@
     * email -> String
 * Status
   * String -> ['Completed', 'Pending']
-* Creation date
+* Due date
   * Date
 * Completion date
-  * Date
+  * Date -> (_updated)
 * Comments
   * String
 * Related control
