@@ -102,3 +102,5 @@
   * String
 * Related control
   * ObjectId
+* Company
+  * ObjectId
