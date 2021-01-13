@@ -18,6 +18,15 @@ None
 * **GET** -> API: /companies
 * **POST** -> API: ??
 
+## Logout
+* **URL:** `/logout`
+* **Name:** logout
+* **Methods:** `GET`
+* **URL Parameters:** None
+* **View:** homepage
+### Data
+None
+
 ## Dashboard
 * **URL:** `/dashboard`
 * **Name:** dashboard
