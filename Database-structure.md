@@ -88,6 +88,8 @@
     * String -> ['Implementado', 'Pendiente', 'Reemplazado']
 
 ## Tasks collection
+* Title
+  * String
 * Responsible
   * Object
     * name -> String
